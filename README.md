@@ -19,18 +19,18 @@ Each lab simulates real-world tasks performed by **Helpdesk, Desktop Support, an
 
 ## 📂 Lab Index
 
-### 🔹 Completed Labs
+### 🔹 Completed Labs (Clickable)
 
-- **Lab 01 – Active Directory Environment Setup**
-- **Lab 02 – Drive Mapping via GPO**
-- **Lab 03 – GPO: Wallpaper, Password, Block CMD**
-- **Lab 04 – NTFS & Share Permissions**
-- **Lab 05 – Printer Deployment via GPO**
-- **Lab 06 – osTicket Helpdesk Workflow**
-- **Lab 07 – Hardware Diagnosis & Repair**
-- **Lab 08 – Remote Troubleshooting Workflow**
-- **Lab 09 – Microsoft Entra ID User, Group & MFA Management**
-- **Lab 10 – Microsoft Intune Endpoint Management & Enrollment Troubleshooting**
+- **[Lab 01 – Active Directory Environment Setup](Lab01_ActiveDirectory_Environment_Setup/)**
+- **[Lab 02 – Drive Mapping via GPO](Lab02_Drive_Mapping_GPO/)**
+- **[Lab 03 – GPO: Wallpaper, Password, Block CMD](Lab03_GPO_Policies_Wallpaper_Password_BlockCMD/)**
+- **[Lab 04 – NTFS & Share Permissions](Lab04_NTFS_Share_Permissions/)**
+- **[Lab 05 – Printer Deployment via GPO](Lab05_Printer_Deployment_via_GPO/)**
+- **[Lab 06 – osTicket Helpdesk Workflow](Lab06_OSTicket_Lab/)**
+- **[Lab 07 – Hardware Diagnosis & Repair](Lab07_Hardware_Diagnosis_Repair/)**
+- **[Lab 08 – Remote Troubleshooting Workflow](Lab08_Remote_Troubleshooting_Workflow/)**
+- **[Lab 09 – Microsoft Entra ID User, Group & MFA Management](Lab09_Microsoft_Entra_ID_User_Group_MFA_Management/)**
+- **[Lab 10 – Microsoft Intune Endpoint Management & Enrollment Troubleshooting](Lab10_Microsoft_Intune_Endpoint_Management/)**
 
 ---
 
@@ -73,5 +73,3 @@ This portfolio demonstrates **real technical ability, strong documentation skill
 
 - **GitHub:** https://github.com/isaphife98  
 - **LinkedIn:** https://www.linkedin.com/in/isaiah-phifer-8b9565271/
-
-
