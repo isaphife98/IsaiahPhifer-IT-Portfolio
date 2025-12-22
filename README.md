@@ -19,7 +19,7 @@ Each lab simulates real-world tasks performed by **Helpdesk, Desktop Support, an
 
 ## 📂 Lab Index
 
-### 🔹 Completed Labs (Clickable)
+### 🔹 Completed Labs
 
 - **[Lab 01 – Active Directory Environment Setup](Lab01_ActiveDirectory_Environment_Setup/)**
 - **[Lab 02 – Drive Mapping via GPO](Lab02_Drive_Mapping_GPO/)**
