@@ -1,224 +1,110 @@
-# 🖥️ Lab 11 – Active Directory IAM Administration & PowerShell Automation
+# Lab 11 – Active Directory IAM Administration & PowerShell Automation
 
-**Windows Server 2022 • Active Directory • IAM • PowerShell • User Provisioning • Security Groups • Access Reviews**
+**Environment:** Windows Server 2022 · Active Directory Domain Services · DNS · PowerShell · NTFS · IAM
 
-This lab demonstrates managing the identity and access lifecycle within an Active Directory environment using both graphical administration tools and PowerShell automation.
+**Domain:** `apex.local` · **Domain controller:** `APEX-DC01` · **Lab network:** `IAM-LAB`
 
-The lab covers user provisioning, department-based access management, security group administration, access review reporting, and employee account deprovisioning.
+## Overview
 
----
+This lab demonstrates a small Active Directory identity lifecycle workflow: domain setup, organizational unit and security-group design, user provisioning, PowerShell administration, department file access, access-review reporting, offboarding, and a final account audit.
 
-## 📁 **01-Domain_and_OU_Configuration**
+## Evidence and Walkthrough
 
-**Screenshots:** [View Domain and OU Configuration](./01-Domain_and_OU_Configuration/)
-### **Actions Performed:**
+### 01 – Domain and OU Configuration
 
-- Configured Windows Server 2022 virtual machine (`APEX-DC01`)
-- Installed Active Directory Domain Services (AD DS)
-- Promoted server to a Domain Controller for `apex.local`
-- Configured internal lab network using VirtualBox
-- Configured server network settings:
-  - **IPv4 Address:** 192.168.10.10
-  - **Subnet Mask:** 255.255.255.0
-- Verified domain configuration using PowerShell
-- Confirmed DNS and NTDS services were running
+Installed the AD DS role, promoted the Windows Server 2022 host to a domain controller, and verified the `apex.local` domain and DNS/NTDS services.
 
-Created organizational units:
+**[View all Domain and OU Configuration screenshots](./01-Domain_and_OU_Configuration/)**
 
-- `_Groups`
-- `_Users`
-- `_Workstations`
-- `_Servers`
+![Domain and OU Configuration](./01-Domain_and_OU_Configuration/01_Domain_Network_Verification.webp)
 
-Created department OUs under `_Users`:
+![Domain Controller and DNS Verification](./01-Domain_and_OU_Configuration/04_Domain_Controller_and_DNS_Verification.webp)
 
-- Finance
-- Human Resources
-- Information Technology
-- Operations
+### 02 – Security Groups and User Provisioning
 
----
+Created department OUs and security groups, provisioned sample user accounts, and assigned users to their department groups.
 
-## 📁 **02-Security_Groups_and_User_Provisioning**
+**[View all Security Groups and User Provisioning screenshots](./02-Security_Groups_and_User_Provisioning/)**
 
-**Screenshots:** [View Security Groups and User Provisioning](./02-Security_Groups_and_User_Provisioning/)
+![Department Security Groups](./02-Security_Groups_and_User_Provisioning/02_Department_Security_Groups.webp)
 
-### **Actions Performed:**
+![Sarah Mitchell Group Membership](./02-Security_Groups_and_User_Provisioning/09_Sarah_Mitchell_Group_Membership.webp)
 
-- Created department-based Active Directory security groups:
-  - **GG_Finance**
-  - **GG_HR**
-  - **GG_IT**
-  - **GG_Operations**
-- Created and organized employee accounts:
-  - James Carter
-  - Michael Brooks
-  - Sarah Mitchell
-  - David Wilson
-  - Olivia Bennett
-- Assigned users to their respective department security groups
-- Used PowerShell Active Directory cmdlets to create and manage accounts
-- Configured user properties, including:
-  - First and last name
-  - SamAccountName
-  - User Principal Name
-  - Department
-  - Organizational Unit
+### 03 – PowerShell IAM Administration
 
----
+Used PowerShell to query users, groups, organizational units, and account attributes, and to create or update identity objects.
 
-## 📁 **03-PowerShell_IAM_Administration**
+**[View all PowerShell IAM Administration screenshots](./03-PowerShell_IAM_Administration/)**
 
-**Screenshots:** [View PowerShell IAM Administration](./03-PowerShell_IAM_Administration/)
+![User and Group Inventory](./03-PowerShell_IAM_Administration/02_User_and_Group_Inventory.webp)
 
-### **Actions Performed:**
+![User and Group Administration Commands](./03-PowerShell_IAM_Administration/11_User_and_Group_Administration_Commands.webp)
 
-- Imported the Active Directory PowerShell module
-- Retrieved domain and Domain Controller information
-- Queried users and security group memberships
-- Created a new user account using `New-ADUser`
-- Assigned department attributes using `Set-ADUser`
-- Added and removed users from security groups
-- Moved user accounts between organizational units using `Move-ADObject`
-- Verified account attributes and group memberships
+### 04 – NTFS Department Access
 
-PowerShell cmdlets utilized:
+Created department data folders, configured group-based NTFS permissions, and used Effective Access to review representative access outcomes.
 
-- `Get-ADUser`
-- `New-ADUser`
-- `Set-ADUser`
-- `Get-ADGroup`
-- `Add-ADGroupMember`
-- `Remove-ADGroupMember`
-- `Move-ADObject`
-- `Disable-ADAccount`
+**[View all NTFS Department Access screenshots](./04-NTFS_Department_Access/)**
 
----
+![Finance Folder NTFS Permissions](./04-NTFS_Department_Access/02_Finance_Folder_NTFS_Permissions.webp)
 
-## 📁 **04-NTFS_Department_Access**
+![Finance Effective Access Permissions](./04-NTFS_Department_Access/08_Finance_Effective_Access_Permissions.webp)
 
-**Screenshots:** [View NTFS Department Access](./04-NTFS_Department_Access/)
+### 05 – IAM Access Review and Reporting
 
-### **Actions Performed:**
+Generated a PowerShell-based CSV inventory containing user names, account names, department, enabled status, and group membership.
 
-Created department folders under `C:\CompanyData`:
+**[View all IAM Access Review and Reporting screenshots](./05-IAM_Access_Review_and_Reporting/)**
 
-- Finance
-- HR
-- IT
-- Operations
+![CSV Access Review Report Generation](./05-IAM_Access_Review_and_Reporting/06_CSV_Access_Review_Report_Generation.webp)
 
-Configured NTFS permissions using Active Directory security groups:
+![CSV Report Opened for Inspection](./05-IAM_Access_Review_and_Reporting/08_CSV_Report_Opened_for_Inspection.webp)
 
-| **Folder** | **Security Group** | **Permission** |
-|---|---|---|
-| Finance | GG_Finance | Modify |
-| HR | GG_HR | Modify |
-| IT | GG_IT | Modify |
-| Operations | GG_Operations | Modify |
+*Note: The CSV report was created inside the Windows Server VM and must be added separately if you want the actual report available in this repository.*
 
-Additional configuration:
+### 06 – Account Deprovisioning
 
-- Reviewed and configured NTFS permission inheritance
-- Removed unnecessary permission entries
-- Assigned department-based access through security groups
-- Used Advanced Security Settings to inspect permissions
-- Used Effective Access to evaluate user-level permissions
+Simulated an employee offboarding workflow for David Wilson: disabled the account, removed department group membership, and moved the account to the Disabled Users OU.
 
----
+**[View all Account Deprovisioning screenshots](./06-Account_Deprovisioning/)**
 
-## 📁 **05-IAM_Access_Review_and_Reporting**
+![Disable David Wilson Account](./06-Account_Deprovisioning/03_Disable_David_Wilson_Account.webp)
 
-**Screenshots:** [View IAM Access Review and Reporting](./05-IAM_Access_Review_and_Reporting/)
+![Verify Offboarding Status and OU](./06-Account_Deprovisioning/05_Verify_Offboarding_Status_and_OU.webp)
 
-### **Actions Performed:**
+### 07 – Final IAM Audit
 
-- Retrieved Active Directory user information using PowerShell
-- Audited account status and department attributes
-- Retrieved security group membership information
-- Created an IAM access review report
-- Exported user and access information to CSV format
-- Verified the exported report was successfully generated
+Queried the disabled account and verified the remaining enabled users in the active Users OU.
 
-**Report generated:** `IAM_Access_Review.csv`
+**[View all Final IAM Audit screenshots](./07-Final_IAM_Audit/)**
 
-Report included:
+![Offboarded Account Attribute Verification](./07-Final_IAM_Audit/04_Offboarded_Account_Attribute_Verification.webp)
 
-- Employee name
-- SamAccountName
-- Department
-- Account enabled status
-- Security group membership
+![Active Users Final Audit](./07-Final_IAM_Audit/05_Active_Users_Final_Audit.webp)
 
----
+## Key Outcomes
 
-## 📁 **06-Account_Deprovisioning**
+- Built and verified the `apex.local` Active Directory domain on `APEX-DC01`.
+- Organized identities into department OUs and assigned department security groups.
+- Used PowerShell to inspect and manage user, group, and OU objects.
+- Applied department-group NTFS permissions and reviewed Effective Access for representative users.
+- Generated an IAM access-review CSV with account and group information.
+- Simulated offboarding by disabling David Wilson, removing group membership, and moving the account to a dedicated disabled-users OU.
+- Verified the final state of the disabled account and remaining active users.
 
-**Screenshots:** [View Account Deprovisioning](./06-Account_Deprovisioning/)
+## Repository Structure
 
-### **Actions Performed:**
+- [01 – Domain and OU Configuration](./01-Domain_and_OU_Configuration/)
+- [02 – Security Groups and User Provisioning](./02-Security_Groups_and_User_Provisioning/)
+- [03 – PowerShell IAM Administration](./03-PowerShell_IAM_Administration/)
+- [04 – NTFS Department Access](./04-NTFS_Department_Access/)
+- [05 – IAM Access Review and Reporting](./05-IAM_Access_Review_and_Reporting/)
+- [06 – Account Deprovisioning](./06-Account_Deprovisioning/)
+- [07 – Final IAM Audit](./07-Final_IAM_Audit/)
+- [00 – Review Unsorted](./00-Review_Unsorted/) – retained items that could not be confidently categorized.
 
-Simulated employee offboarding for **David Wilson**.
+## Notes
 
-- Created a dedicated `_Disabled Users` organizational unit
-- Retrieved and verified the employee's Active Directory account
-- Disabled the user account using `Disable-ADAccount`
-- Removed the user from `GG_Operations`
-- Moved the account into `_Disabled Users`
-- Verified the account was disabled
-- Confirmed the account no longer had security group memberships
+The screenshots document the steps and outputs captured during this lab. The access-review CSV is not included in this screenshot package. Export or copy it from the VM and add it to section 05 if you want the actual CSV file in the repository.
 
-Final verification confirmed:
-
-- **Account:** David Wilson
-- **Enabled:** False
-- **Department:** Operations
-- **Organizational Unit:** `_Disabled Users`
-- **Group Membership:** Empty
-
----
-
-## 📁 **07-Final_IAM_Audit**
-
-**Screenshots:** [View Final IAM Audit](./07-Final_IAM_Audit/)
-### **Actions Performed:**
-
-- Performed a final Active Directory user audit
-- Queried all users remaining in the active `_Users` OU
-- Verified account status and department attributes
-- Confirmed remaining employee accounts were enabled
-- Confirmed the deprovisioned account was no longer in the active Users OU
-
-Final audit confirmed four active employee accounts:
-
-- James Carter
-- Michael Brooks
-- Sarah Mitchell
-- Olivia Bennett
-
----
-
-## 🎯 **Final Result**
-
-This lab demonstrates an enterprise-style Active Directory identity and access management workflow.
-
-Skills demonstrated:
-
-- Active Directory domain administration
-- Organizational Unit management
-- User provisioning and deprovisioning
-- Security group administration
-- PowerShell automation
-- Department-based access management
-- NTFS permission configuration
-- IAM access reviews and CSV reporting
-- Employee offboarding procedures
-- Account status and access verification
-
-This project demonstrates practical IAM and Windows administration skills applicable to:
-
-- IAM Analyst
-- Active Directory Administrator
-- Junior Systems Administrator
-- Microsoft Entra ID Administrator
-- IT Support / Infrastructure Engineer
+Review the unsorted folder before public release and redact any sensitive information.
