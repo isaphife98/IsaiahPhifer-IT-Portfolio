@@ -41,7 +41,7 @@ Created department OUs under `_Users`:
 
 ## 📁 **02-Security_Groups_and_User_Provisioning**
 
-**Screenshots stored in:** `02-Security_Groups_and_User_Provisioning`
+**Screenshots:** [View Security Groups and User Provisioning](./02-Security_Groups_and_User_Provisioning/)
 
 ### **Actions Performed:**
 
@@ -69,7 +69,7 @@ Created department OUs under `_Users`:
 
 ## 📁 **03-PowerShell_IAM_Administration**
 
-**Screenshots stored in:** `03-PowerShell_IAM_Administration`
+**Screenshots:** [View PowerShell IAM Administration](./03-PowerShell_IAM_Administration/)
 
 ### **Actions Performed:**
 
@@ -97,7 +97,7 @@ PowerShell cmdlets utilized:
 
 ## 📁 **04-NTFS_Department_Access**
 
-**Screenshots stored in:** `04-NTFS_Department_Access`
+**Screenshots:** [View NTFS Department Access](./04-NTFS_Department_Access/)
 
 ### **Actions Performed:**
 
@@ -129,7 +129,7 @@ Additional configuration:
 
 ## 📁 **05-IAM_Access_Review_and_Reporting**
 
-**Screenshots stored in:** `05-IAM_Access_Review_and_Reporting`
+**Screenshots:** [View IAM Access Review and Reporting](./05-IAM_Access_Review_and_Reporting/)
 
 ### **Actions Performed:**
 
@@ -154,7 +154,7 @@ Report included:
 
 ## 📁 **06-Account_Deprovisioning**
 
-**Screenshots stored in:** `06-Account_Deprovisioning`
+**Screenshots:** [View Account Deprovisioning](./06-Account_Deprovisioning/)
 
 ### **Actions Performed:**
 
@@ -180,8 +180,7 @@ Final verification confirmed:
 
 ## 📁 **07-Final_IAM_Audit**
 
-**Screenshots stored in:** `07-Final_IAM_Audit`
-
+**Screenshots:** [View Final IAM Audit](./07-Final_IAM_Audit/)
 ### **Actions Performed:**
 
 - Performed a final Active Directory user audit
