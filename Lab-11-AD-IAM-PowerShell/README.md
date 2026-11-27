@@ -14,13 +14,11 @@ This lab demonstrates a small Active Directory identity lifecycle workflow: doma
 
 Installed the AD DS role, promoted the Windows Server 2022 host to a domain controller, and verified the `apex.local` domain and DNS/NTDS services.
 
-![Domain and OU Configuration Screenshot 1](./01-Domain_and_OU_Configuration/01_Screenshot_01.webp)
-
-![Domain and OU Configuration Screenshot 2](./01-Domain_and_OU_Configuration/01_Screenshot_02.webp)
-
-![Domain and OU Configuration Screenshot 3](./01-Domain_and_OU_Configuration/01_Screenshot_03.webp)
-
-![Domain and OU Configuration Screenshot 4](./01-Domain_and_OU_Configuration/01_Screenshot_04.webp)
+**Screenshot evidence:**
+- [Domain and Network Verification](./01-Domain_and_OU_Configuration/01_Screenshot_01.webp)
+- [AD DS Installation](./01-Domain_and_OU_Configuration/02_Screenshot_02.webp)
+- [Active Directory Configuration](./01-Domain_and_OU_Configuration/03_Screenshot_03.webp)
+- [Domain Controller Verification](./01-Domain_and_OU_Configuration/04_Screenshot_04.webp)
 
 ### 02 – Security Groups and User Provisioning
 
