@@ -10,8 +10,7 @@ The lab covers user provisioning, department-based access management, security g
 
 ## 📁 **01-Domain_and_OU_Configuration**
 
-**Screenshots stored in:** `01-Domain_and_OU_Configuration`
-
+**Screenshots:** [View Domain and OU Configuration](./01-Domain_and_OU_Configuration/)
 ### **Actions Performed:**
 
 - Configured Windows Server 2022 virtual machine (`APEX-DC01`)
