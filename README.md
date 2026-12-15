@@ -1,19 +1,19 @@
-# 🖥️ Isaiah Phifer – IT & IAM Portfolio
+# 🖥️ Isaiah Phifer – IT Support Portfolio
 
-Welcome to my IT Support, Systems Administration, and Identity & Access Management (IAM) portfolio.
+Welcome to my professional IT Support & Systems Administration portfolio.  
+This repository showcases full, hands-on enterprise IT labs across:
 
-This repository showcases hands-on enterprise IT labs across:
+- Active Directory & GPO  
+- Windows Server Administration  
+- File Permissions (NTFS/Share)  
+- Ticketing Systems workflow (osTicket)  
+- Troubleshooting and Support Workflows  
+- Hardware Diagnostics  
+- Virtualization (VirtualBox)  
+- Microsoft Entra ID (Azure AD)  
+- Microsoft Intune (Endpoint Management)  
 
-- Active Directory & Group Policy
-- Microsoft Entra ID & Intune
-- Identity Lifecycle & Access Management
-- User Provisioning & Deprovisioning
-- PowerShell Administration & Automation
-- Access Reviews & Auditing
-- Windows Server & NTFS Permissions
-- Technical Support & Troubleshooting
-
-Each lab simulates real-world tasks performed by **IAM Analysts, Systems Administrators, and IT Support Professionals.**
+Each lab simulates real-world tasks performed by **Helpdesk, Desktop Support, and Junior SysAdmin** roles.
 
 ---
 
@@ -31,12 +31,13 @@ Each lab simulates real-world tasks performed by **IAM Analysts, Systems Adminis
 - **[Lab 08 – Remote Troubleshooting Workflow](Lab08_Remote_Troubleshooting_Workflow/)**
 - **[Lab 09 – Microsoft Entra ID User, Group & MFA Management](Lab09_Microsoft_Entra_ID_User_Group_MFA_Management/)**
 - **[Lab 10 – Microsoft Intune Endpoint Management & Enrollment Troubleshooting](Lab10_Microsoft_Intune_Endpoint_Management/)**
-- **[Lab 11 – Active Directory IAM Administration & PowerShell Automation](Lab-11-AD-IAM-PowerShell/)**
+
 ---
 
 ## 🧰 Technologies & Tools
 
-- Windows Server 2019/2022 & Windows 10.- Active Directory, DNS, DHCP  
+- Windows Server 2019 / Windows 10  
+- Active Directory, DNS, DHCP  
 - Group Policy Management Console (GPMC)  
 - NTFS Permissions & File Server Management  
 - Microsoft Entra ID (Azure AD)  
@@ -51,13 +52,21 @@ Each lab simulates real-world tasks performed by **IAM Analysts, Systems Adminis
 
 ## 🧑‍💻 About Me
 
-CompTIA A+ and Security+ certified IT professional with enterprise experience in technical support, Active Directory, Microsoft Entra ID, Intune, and ServiceNow.
+I am an entry-level **IT Support Specialist / Junior Systems Administrator** with hands-on experience in:
 
-Currently focused on Identity and Access Management (IAM), identity security, PowerShell automation, and cybersecurity. My portfolio demonstrates practical experience through simulated enterprise environments and hands-on technical projects.
+- Enterprise Windows Administration  
+- User & Group Management  
+- Group Policy Automation  
+- File Server Permissions  
+- Microsoft Entra ID (Cloud Identity)  
+- Microsoft Intune & Endpoint Management  
+- MFA & Authentication Troubleshooting  
+- Helpdesk Workflow Support  
+- System Troubleshooting  
+- Virtualization and Lab Building  
 
-- ✅ CompTIA A+
-- ✅ CompTIA Security+
-- 📚 Microsoft SC-300: Identity and Access Administrator (In Progress)
+This portfolio demonstrates **real technical ability, strong documentation skills, and realistic enterprise workflows**.
+
 ---
 
 ## 🤝 Connect With Me
