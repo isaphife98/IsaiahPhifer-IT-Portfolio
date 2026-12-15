@@ -1,19 +1,18 @@
-# 🖥️ Isaiah Phifer – IT Support Portfolio
+Welcome to my IT Support, Systems Administration, and Identity & Access Management (IAM) portfolio.
 
-Welcome to my professional IT Support & Systems Administration portfolio.  
-This repository showcases full, hands-on enterprise IT labs across:
+This repository showcases hands-on enterprise IT labs across:
 
-- Active Directory & GPO  
-- Windows Server Administration  
-- File Permissions (NTFS/Share)  
-- Ticketing Systems workflow (osTicket)  
-- Troubleshooting and Support Workflows  
-- Hardware Diagnostics  
-- Virtualization (VirtualBox)  
-- Microsoft Entra ID (Azure AD)  
-- Microsoft Intune (Endpoint Management)  
+- Active Directory & Group Policy
+- Microsoft Entra ID & Intune
+- Identity Lifecycle Management
+- User Provisioning & Deprovisioning
+- Role-Based Access Control (RBAC)
+- PowerShell Administration & Automation
+- Access Reviews & Identity Auditing
+- Windows Server & NTFS Permissions
+- Technical Support & Troubleshooting
 
-Each lab simulates real-world tasks performed by **Helpdesk, Desktop Support, and Junior SysAdmin** roles.
+Each lab simulates real-world tasks performed by **IAM Analysts, Systems Administrators, and IT Support Professionals.**
 
 ---
 
@@ -37,17 +36,17 @@ Each lab simulates real-world tasks performed by **Helpdesk, Desktop Support, an
 
 ## 🧰 Technologies & Tools
 
-- Windows Server 2019 / Windows 10  
-- Active Directory, DNS, DHCP  
-- Group Policy Management Console (GPMC)  
-- NTFS Permissions & File Server Management  
-- Microsoft Entra ID (Azure AD)  
-- Microsoft Intune (Endpoint Manager)  
-- MFA & Sign-in Log Analysis  
-- osTicket Ticketing System  
-- VirtualBox  
-- Troubleshooting Tools (`ping`, `gpresult`, Event Viewer)  
-- PowerShell  
+- Windows Server 2019/2022 & Windows 10
+- Active Directory, DNS & DHCP
+- Microsoft Entra ID (Azure AD)
+- Microsoft Intune
+- PowerShell & CSV Reporting
+- Group Policy Management (GPMC)
+- MFA & Sign-in Log Analysis
+- NTFS Permissions & Least Privilege
+- ServiceNow & osTicket
+- VirtualBox
+- Event Viewer & Troubleshooting Tools
 
 ---
 
