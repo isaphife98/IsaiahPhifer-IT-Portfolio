@@ -7,8 +7,8 @@ This lab demonstrates enrolling a Windows device into Microsoft Entra ID, valida
 
 ---
 
-## 📁 screenshots
-All screenshots are stored in this folder.
+## 📁 Screenshots
+[View all screenshots](./screenshots/)
 
 ---
 
@@ -18,32 +18,32 @@ All screenshots are stored in this folder.
 - Logged into Microsoft Intune Admin Center
 - Reviewed Devices overview dashboard
 
-📸 Step01_Intune_Admin_Center_Overview.png
+📸 [View Intune Admin Center Overview](./screenshots/Step01_Intune_Admin_Center_Overview.png)
 
 ### Step 02 – Windows Device Enrollment
 - Connected device via **Access work or school**
 - Signed in with Entra ID user
 
-📸 Step02_Device_Enrollment_WorkAccess.png
+📸 [View Windows Device Enrollment](./screenshots/Step02_Device_Enrollment_WorkAccess.png)
 
 ### Step 03 – Device Visibility Verification
 - Confirmed device appeared under user devices
 - Verified Entra registration
 
-📸 Step03_Device_Visible_In_Intune.png
+📸 [View Device Visibility Verification](./screenshots/Step03_Device_Visible_In_Intune.png)
 
 ### Step 04 – Auto-Enrollment Troubleshooting
 - Attempted Intune automatic enrollment
 - Identified missing Intune service principal
 - Determined licensing dependency
 
-📸 Step04_Intune_AutoEnrollment_ServicePrincipal_Error.png
+📸 [View Auto-Enrollment Error](./screenshots/Step04_Intune_AutoEnrollment_ServicePrincipal_Error.png)
 
 ### Step 05 – Windows Devices View Validation
 - Validated Windows devices view behavior
 - Confirmed expected error in unlicensed tenant
 
-📸 Step05_Intune_Windows_Devices_View_Error.png
+📸 [View Windows Devices Error](./screenshots/Step05_Intune_Windows_Devices_View_Error.png)
 
 ---
 
