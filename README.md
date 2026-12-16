@@ -31,7 +31,7 @@ Each lab simulates real-world tasks performed by **IAM Analysts, Systems Adminis
 - **[Lab 09 – Microsoft Entra ID User, Group & MFA Management](Lab09_Microsoft_Entra_ID_User_Group_MFA_Management/)**
 - **[Lab 10 – Microsoft Intune Endpoint Management & Enrollment Troubleshooting](Lab10_Microsoft_Intune_Endpoint_Management/)**
 - **[Lab 11 – Active Directory IAM Administration & PowerShell Automation](Lab-11-AD-IAM-PowerShell/)**
-
+- [Lab 12 – Microsoft Entra ID Conditional Access & SAML SSO](./Lab-12-Entra-ID-Conditional-Access-SSO/)
 ---
 
 ## 🧰 Technologies & Tools
